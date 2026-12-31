@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-server/
+stage/
+release/
+data/portal-config.json
+data/portal-config.json.tmp
+data/uploads/
+.env
+*.log
+.DS_Store
+Thumbs.db
